@@ -3,7 +3,7 @@
   "wake_word": "Hello Robo",
   "author": "csenkeyt",
   "website": "https://github.com/csenkeyt/csenkeyt/",
-  "model": "hello_robo.tflite",
+  "model": "https://github.com/csenkeyt/csenkeyt/raw/refs/heads/master/hello_robo.tflite",
   "trained_languages": ["hu"],
   "version": 2,
   "micro": {
