@@ -1,7 +1,7 @@
 {
   "type": "micro",
   "wake_word": "Hello Robo",
-  "author": "Sajat",
+  "author": "Csenkey Tamas",
   "website": "",
   "model": "hello_robo.tflite",
   "trained_languages": ["hu"],
